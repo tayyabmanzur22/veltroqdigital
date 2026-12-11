@@ -1,165 +1,70 @@
 <?php
-declare(strict_types=1);
-
-$year = date('Y');
+$pageTitle = 'Veltroq Digital — Ideas into useful digital things';
+$pageDescription = 'A software house for websites, apps, custom software, ecommerce, design, and the digital work in between.';
+$activePage = 'home';
+require __DIR__ . '/includes/header.php';
 ?>
-<!doctype html>
-<html lang="en">
-<head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#101413">
-    <meta name="description" content="Veltroq Digital is getting ready. Thoughtful digital experiences are on the way.">
-    <title>Veltroq Digital — Coming Soon</title>
-    <style>
-        :root {
-            color-scheme: dark;
-            --ink: #f4f5f0;
-            --muted: #a7b0aa;
-            --accent: #c1f36b;
-            --bg: #101413;
-        }
-
-        * { box-sizing: border-box; }
-
-        body {
-            min-height: 100vh;
-            margin: 0;
-            display: grid;
-            place-items: center;
-            overflow: hidden;
-            color: var(--ink);
-            background:
-                radial-gradient(ellipse at 72% 42%, rgba(193, 243, 107, .10), transparent 34rem),
-                var(--bg);
-            font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-        }
-
-        body::before {
-            position: fixed;
-            inset: 0;
-            z-index: -1;
-            background-image: linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px);
-            background-size: 64px 64px;
-            mask-image: linear-gradient(to bottom, black, transparent 85%);
-            content: "";
-        }
-
-        main {
-            width: min(100% - 3rem, 1100px);
-            padding: clamp(2rem, 8vw, 6.5rem) 0;
-        }
-
-        .topline, footer {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 1rem;
-        }
-
-        .brand {
-            display: inline-flex;
-            align-items: center;
-            gap: .75rem;
-            font-size: .9rem;
-            font-weight: 700;
-            letter-spacing: .12em;
-            text-transform: uppercase;
-        }
-
-        .mark {
-            display: grid;
-            width: 2rem;
-            aspect-ratio: 1;
-            place-items: center;
-            border: 1px solid rgba(193, 243, 107, .55);
-            border-radius: 50%;
-            color: var(--accent);
-            font-size: .85rem;
-        }
-
-        .status {
-            display: inline-flex;
-            align-items: center;
-            gap: .55rem;
-            color: var(--muted);
-            font-size: .75rem;
-            letter-spacing: .12em;
-            text-transform: uppercase;
-        }
-
-        .status::before {
-            width: .45rem;
-            aspect-ratio: 1;
-            border-radius: 50%;
-            background: var(--accent);
-            box-shadow: 0 0 14px var(--accent);
-            content: "";
-        }
-
-        .hero { max-width: 850px; margin: clamp(5rem, 13vh, 9rem) 0 clamp(4rem, 10vh, 7rem); }
-
-        .eyebrow {
-            margin: 0 0 1.4rem;
-            color: var(--accent);
-            font-size: .78rem;
-            font-weight: 650;
-            letter-spacing: .2em;
-            text-transform: uppercase;
-        }
-
-        h1 {
-            margin: 0;
-            font-size: clamp(3.4rem, 9vw, 7.6rem);
-            font-weight: 570;
-            letter-spacing: -.075em;
-            line-height: .98;
-        }
-
-        h1 span { color: var(--accent); }
-
-        .intro {
-            max-width: 34rem;
-            margin: 1.8rem 0 0;
-            color: var(--muted);
-            font-size: clamp(1rem, 2vw, 1.18rem);
-            line-height: 1.75;
-        }
-
-        footer {
-            padding-top: 1.35rem;
-            border-top: 1px solid rgba(255,255,255,.13);
-            color: var(--muted);
-            font-size: .78rem;
-        }
-
-        footer p { margin: 0; }
-        footer .location { color: var(--ink); letter-spacing: .08em; text-transform: uppercase; }
-
-        @media (max-width: 520px) {
-            main { width: min(100% - 2rem, 1100px); }
-            .status { font-size: .65rem; }
-            footer { align-items: flex-start; flex-direction: column; }
-        }
-    </style>
-</head>
-<body>
-    <main>
-        <div class="topline">
-            <div class="brand"><span class="mark" aria-hidden="true">V</span> Veltroq Digital</div>
-            <div class="status">A new digital chapter is loading</div>
+<section class="hero hero-home page-wrap">
+    <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> Independent digital studio · Working worldwide</p>
+        <h1>Ideas are easy.<br><span class="headline-accent">Making them work</span><br>is what we do.</h1>
+        <p class="hero-description">From a first sketch to a fully working product, we bring strategy, design, and technology together to help good ideas find their shape.</p>
+        <div class="hero-actions">
+            <a class="button button-lime" href="contact.php">Tell us what you’re building <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="services.php">Explore what we do <span aria-hidden="true">↓</span></a>
         </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="art-sun"></div><div class="art-core"><span>V</span></div>
+        <div class="art-tag tag-build">BUILD <i>✳</i></div>
+        <div class="art-tag tag-think">THINK <i>↗</i></div>
+        <div class="art-tag tag-make">MAKE <i>◎</i></div>
+        <span class="art-coordinate">R 01 / 26</span>
+    </div>
+</section>
 
-        <section class="hero" aria-labelledby="headline">
-            <p class="eyebrow">Something good is taking shape</p>
-            <h1 id="headline">We’re making<br>room for <span>what’s next.</span></h1>
-            <p class="intro">Veltroq Digital is getting ready to launch. We’re crafting thoughtful digital experiences, and we can’t wait to share what’s coming.</p>
-        </section>
+<section class="ticker" aria-label="Our capabilities">
+    <div class="ticker-track"><span>Websites</span><i>✳</i><span>Software</span><i>✳</i><span>Apps</span><i>✳</i><span>Design</span><i>✳</i><span>Automation</span><i>✳</i><span>Websites</span><i>✳</i><span>Software</span><i>✳</i><span>Apps</span><i>✳</i><span>Design</span><i>✳</i><span>Automation</span><i>✳</i></div>
+</section>
 
-        <footer>
-            <p>More soon. Stay curious.</p>
-            <p class="location">© <?= $year ?> Veltroq Digital</p>
-        </footer>
-    </main>
-</body>
-</html>
+<section class="section page-wrap intro-section">
+    <div class="section-kicker"><span>01 / WHAT WE DO</span><span>GOOD WORK, BUILT TO LAST</span></div>
+    <div class="intro-grid">
+        <h2>One partner for<br><span class="serif-accent">the whole picture.</span></h2>
+        <div><p class="large-copy">We’re a generalist software house with a simple belief: the right solution depends on the problem, not a preset menu.</p><p>We work across disciplines to make the thing your business needs—whether that’s a sharp website, an internal tool, a mobile app, a new brand, or a system that finally gets your busywork out of the way.</p><a class="arrow-link" href="about.php">Get to know us <span>↗</span></a></div>
+    </div>
+</section>
+
+<section class="section services-preview">
+    <div class="page-wrap">
+        <div class="section-kicker"><span>02 / WHAT WE CAN MAKE</span><a href="services.php">ALL SERVICES ↗</a></div>
+        <div class="section-heading-row"><h2>Many kinds of work.<br><span class="serif-accent">One thoughtful team.</span></h2><p>Bring us the challenge, the idea, or just the beginning of a question.</p></div>
+        <div class="service-grid">
+            <a class="service-card" href="services.php#web"><span class="card-index">01</span><span class="service-icon icon-web" aria-hidden="true">↗</span><h3>Websites &amp; digital experiences</h3><p>Brand-led websites, landing pages, platforms, and ecommerce that make a strong first impression and work hard behind the scenes.</p><span class="card-arrow">↗</span></a>
+            <a class="service-card" href="services.php#software"><span class="card-index">02</span><span class="service-icon icon-software" aria-hidden="true">⌘</span><h3>Software &amp; business systems</h3><p>Custom tools, dashboards, portals, and practical software built around how your team actually works.</p><span class="card-arrow">↗</span></a>
+            <a class="service-card" href="services.php#apps"><span class="card-index">03</span><span class="service-icon icon-apps" aria-hidden="true">▣</span><h3>Apps &amp; integrations</h3><p>Mobile products and connected services that make useful ideas easier to access, manage, and grow.</p><span class="card-arrow">↗</span></a>
+            <a class="service-card" href="services.php#design"><span class="card-index">04</span><span class="service-icon icon-design" aria-hidden="true">✳</span><h3>Brand &amp; product design</h3><p>Clear identities and intuitive interfaces that give your product a point of view and people a reason to use it.</p><span class="card-arrow">↗</span></a>
+        </div>
+    </div>
+</section>
+
+<section class="section process-section page-wrap">
+    <div class="section-kicker"><span>03 / HOW WE WORK</span><span>FROM FIRST CHAT TO WHAT’S NEXT</span></div>
+    <div class="process-intro"><h2>Clear steps.<br><span class="serif-accent">Good momentum.</span></h2><p>No mystery process or jargon maze. We stay collaborative, make decisions visible, and keep the work moving.</p></div>
+    <div class="process-list">
+        <article class="process-step"><span class="step-no">01</span><h3>Listen &amp; understand</h3><p>We get to know your goals, your people, and what’s getting in the way.</p><span class="step-symbol">⌕</span></article>
+        <article class="process-step"><span class="step-no">02</span><h3>Shape the right plan</h3><p>We map the scope, design, and technology around what will make a difference.</p><span class="step-symbol">↗</span></article>
+        <article class="process-step"><span class="step-no">03</span><h3>Make it together</h3><p>We build in the open, share progress, and refine the details with you.</p><span class="step-symbol">✳</span></article>
+        <article class="process-step"><span class="step-no">04</span><h3>Launch &amp; keep growing</h3><p>We help you get it out into the world and support the next version too.</p><span class="step-symbol">↗</span></article>
+    </div>
+</section>
+
+<section class="manifesto">
+    <div class="page-wrap manifesto-inner"><span class="manifesto-mark" aria-hidden="true">“</span><p>Technology should make things <em>clearer, kinder, and more useful.</em> That’s the bar we bring to every brief.</p><a class="button button-dark" href="about.php">A little about us <span aria-hidden="true">↗</span></a></div>
+</section>
+
+<section class="cta-section page-wrap">
+    <div class="cta-orb" aria-hidden="true">V</div><div class="cta-copy"><p class="eyebrow">Have a challenge? An idea? A half-finished note?</p><h2>Let’s make it<br><span class="serif-accent">something real.</span></h2></div><a class="button button-lime" href="contact.php">Start a conversation <span aria-hidden="true">↗</span></a>
+</section>
+<?php require __DIR__ . '/includes/footer.php'; ?>
